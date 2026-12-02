@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 1,
+            "activePatchIndex": 2,
             "patches": [
                 {
                     "date": 1796224749767,
@@ -12,6 +12,10 @@
                 {
                     "date": 1796225013579,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -318,9 +318,9 @@\n                             </div>\r\n                             <a href=\"#\" class=\"block px-4 py-2.5 text-sm font-bold text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors\">\r\n                                 اکانت من\r\n                             </a>\r\n-                            <a href=\"#\" class=\"block px-4 py-2.5 text-sm font-bold text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors\">\r\n+                            <a href=\"orders.html\" class=\"block px-4 py-2.5 text-sm font-bold text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors\">\r\n                                 لیست سفارشات\r\n                             </a>\r\n                             <div class=\"border-t border-slate-100 mt-1 pt-1\">\r\n                                 <a href=\"#\" class=\"block px-4 py-2.5 text-sm font-bold text-red-600 hover:text-red-700 hover:bg-red-50 rounded-xl transition-colors flex items-center gap-2\">\r\n"
+                },
+                {
+                    "date": 1796225661764,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -17,9 +17,9 @@\n     <div class=\"max-w-[1400px] mx-auto px-4 md:px-8\">\r\n         <div class=\"flex items-center justify-between h-20\">\r\n             <div class=\"flex-shrink-0 flex items-center gap-3\">\r\n                 <a href=\"index.html\" class=\"opacity-80 hover:opacity-100 transition-opacity\">\r\n-                    <img src=\"images/logo.png\" alt=\"نواخودرو\" class=\"h-8 w-auto object-contain\">\r\n+                    <img src=\"images/navakhodro-logo.jpg\" alt=\"نواخودرو\" class=\"h-8 w-auto object-contain\">\r\n                 </a>\r\n             </div>\r\n             <!-- منوی دسکتاپ -->\r\n             <nav class=\"hidden lg:flex items-center gap-1 h-full\">\r\n"
                 }
             ],
             "date": 1796224749767,
